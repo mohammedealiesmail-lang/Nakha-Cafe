@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نكهة | كافيه</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader">
+ <div class="loader-logo">نكهة</div>
+<div class="dots"><span></span><span></span><span></span></div>
+  <p>بنجهز طلبك ...</p>
+  <div class="load-bar"><span></span></div>
+</div>
+<div class="offer-bar">
+  🎉 خصم 20% على المشروبات الباردة النهاردة بس
+  <button id="closeOffer">✕</button>
+</div>
+<header>
+  <div class="logo">نكهة ☕</div>
+  <button id="menuBtn">☰</button>
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="#about">عن الكافيه</a>
+    <a href="menu.html">المنيو</a>
+    <a href="#reserve">احجز طاولة</a>
+  </nav>
+  <a class="order-btn" href="menu.html">اطلب دلوقتي</a>
+</header>
+
+<section class="hero">
+  <h1>كل نكهة ليها حكاية</h1>
+  <p>قهوة سخنة وساقعة، عصاير فريش، وحاجة حلوة على مزاجك</p>
+  <a class="main-btn" href="menu.html">شوف المنيو</a>
+</section>
+
+<section class="cats">
+  <a class="cat" href="menu.html#hot">☕<span>قهوة سخنة</span></a>
+  <a class="cat" href="menu.html#cold">🧊<span>قهوة ساقعة</span></a>
+  <a class="cat" href="menu.html#juice">🍹<span>عصاير فريش</span></a>
+  <a class="cat" href="menu.html#sweet">🍰<span>حاجة حلوة</span></a>
+</section>
+<h2 class="sec-title">🔥 الأكثر طلبًا</h2>
+<div class="grid">
+  <div class="card"><h3>سبانيش لاتيه</h3><p>إسبريسو ولبن مكثف محلى وتلج، مسكر وكريمي</p><b>90 جنيه</b></div>
+  <div class="card"><h3>مانجا فريش</h3><p>مانجا طبيعية من غير إضافات</p><b>70 جنيه</b></div>
+  <div class="card"><h3>تشيز كيك لوتس</h3><p>تشيز كيك بصوص اللوتس</p><b>80 جنيه</b></div>
+</div>
+<section class="about" id="about">
+  <h2>عن الكافيه</h2>
+  <p>نكهة بدأ بحب بسيط للقهوة، وهدفنا نقدملك كوباية مظبوطة ومكان هادي تقعد فيه على مزاجك، سواء جاي تشتغل أو تقابل صحابك.</p>
+
+  <div class="about-info">
+    <div>
+      <h3>ساعات العمل</h3>
+      <p id="openStatus"></p>
+      <p>كل يوم: 8 الصبح - 12 بالليل</p>
+      <p>الجمعة: 10 الصبح - 12 بالليل</p>
+    </div>
+    <div>
+      <h3>العنوان</h3>
+      <p>شارع التحرير، وسط البلد، القاهرة</p>
+      <p>📞 01210221265</p>
+    </div>
+  </div>
+
+  <iframe class="map" src="https://www.google.com/maps?q=Cairo&output=embed" loading="lazy"></iframe>
+
+  <h2>أجواء المكان</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600">
+    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600">
+    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600">
+    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600">
+  </div>
+</section>
+<a class="whats" href="https://wa.me/201210221265" target="_blank">💬 واتساب</a>
+<section id="reviews">
+  <h2>آراء عملائنا ⭐</h2>
+  <div class="reviews">
+    <div class="review">
+      <p class="stars">★★★★★</p>
+      <p>"أحلى قهوة جربتها، والمكان هادي ومريح جدًا."</p>
+      <strong>أحمد محمد</strong>
+    </div>
+    <div class="review">
+      <p class="stars">★★★★★</p>
+      <p>"الحلويات تحفة، والتعامل راقي. بقيت آجي كل أسبوع."</p>
+      <strong>سارة علي</strong>
+    </div>
+    <div class="review">
+      <p class="stars">★★★★☆</p>
+      <p>"مكان جميل للشغل والمذاكرة، والواي فاي سريع."</p>
+      <strong>كريم حسن</strong>
+    </div>
+  </div>
+</section>
+<section class="reserve" id="reserve">
+  <h2>احجز طاولة</h2>
+  <form id="reserveForm" novalidate>
+    <input type="text" id="rName" placeholder="الاسم">
+    <input type="tel" id="rPhone" placeholder="رقم الموبايل">
+    <input type="date" id="rDate">
+    <input type="time" id="rTime">
+    <input type="number" id="rGuests" placeholder="عدد الأفراد" min="1" max="20">
+    <textarea id="rNotes" placeholder="ملاحظات (اختياري)"></textarea>
+    <p id="rError" class="error"></p>
+    <p id="rOk" class="ok"></p>
+    <button type="submit">تأكيد الحجز</button>
+  </form>
+</section>
+<section class="cart-box">
+  <h2>🛒 سلتك</h2>
+  <div id="cartItems"><p>السلة فاضية، اختار حاجة من المنيو</p></div>
+  <h3>الإجمالي: <span id="cartTotal">0</span> جنيه</h3>
+</section>
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>☕ كافيه نكهة</h3>
+      <p>قهوتك المفضلة في مكان هادي، من 8 الصبح لـ 12 بالليل.</p>
+      
+    </div>
+   
+    <div>
+      <h3>تواصل معانا</h3>
+      <p>📍 العنوان: شارع النيل، القاهرة</p>
+      <p>📞 01210221265</p>
+      <p>✉️ hello@cafe.com</p>
+    </div>
+  </div>
+  <p class="copy">© 2026 كافيه نكهة كل الحقوق محفوظة.</p>
+</footer>
+<script src="script.js"></script>
+<div id="lightbox">
+  <img id="lightImg" alt="">
+</div>
+<button id="topBtn">↑</button>
+</body>
+</html>
